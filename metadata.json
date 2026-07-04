@@ -1,0 +1,6 @@
+{
+  "name": "IB Tech E-Health Platform",
+  "description": "Enterprise-grade digital health platform connecting patients, hospitals, doctors, and administrators in Ethiopia with Fayda ID integration and Telebirr payments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
